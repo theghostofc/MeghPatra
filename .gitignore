@@ -1,0 +1,38 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+
+# Desktop preview build
+tools/preview/out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local secrets and overrides (never commit these)
+.env
+.env.*
+secrets.h
+*.local.h
+*.pem
+*.key
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
